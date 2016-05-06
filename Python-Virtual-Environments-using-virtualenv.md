@@ -1,6 +1,8 @@
 ## Why should you use virtual environments?
 
+When working on multiple (Python) projects, it is often the case the version requirements of one project conflict with those of another one. For instance, your company's project might use django 1.9, but your personal project was built on django 1.7.
 
+If you install Python packages globally, you are bound to run into compatibility issues. Virtual environments aim to solve this problem by providing you with isolated containers (called environments) for your projects, in such a way that the dependencies of one project are completely separate from those of another.
 
 ## Meet Virtualenv
 
@@ -71,7 +73,7 @@ Work on your project while keeping the virtual environment activated. When you a
 (venv)$ deactivate
 ```
 
-If you list your pip-installed packages, you should see your global and user Python packages again.
+If you list your pip-installed packages, you should see your global and user Python packages again. The packages you installed while in your virtual environment do not appear.
 
 Good work! You've just learned how to setup a virtual environment for your Python projects. You may replicate these steps everytime to ensure one project's packages or versions don't conflict with another one's.
 
