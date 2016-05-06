@@ -13,13 +13,13 @@
 
 ## Meetup 2:
 
+- Different algorithms and when to use them 
+  - Linear models - linear and logistic regressions 
+  - Non parametric model - KNN 
+  - Random Forests
+
 - How to validate your results 
   - Validation metrics
+  - Understanding the confusion matrix
   - ROC curves 
-  - How to avoid Overfitting  
-  - Cross validation 
-
-- Different algorithms and when to use them 
-  - Algo1 
-  - Algo2 
-  - Algo3 
+  - Recognizing and dealing with over- and underfit
