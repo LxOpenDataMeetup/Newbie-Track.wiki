@@ -2,6 +2,8 @@
 
 ## Meet Virtualenv
 
+`virtualenv` is a tool to create isolated Python environments. In practical terms, it allows you to install packages within a container without causing conflicts with your globally installed packages (or with those of other virtual environments).
+
 ### Installing Virtualenv
 
 In the following code snippets, we use `$` to indicate the command line. Do not include this symbol when copying the commands!
