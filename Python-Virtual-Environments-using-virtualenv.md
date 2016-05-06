@@ -56,7 +56,7 @@ Use pip to add packages as you would normally:
 Work on your project while keeping the virtual environment activated. When you are done, don't forget to deactivate it:
 
 ```bash
-$ deactivate
+(venv)$ deactivate
 ```
 
 If you list your pip-installed packages, you should see your global and user Python packages again.
