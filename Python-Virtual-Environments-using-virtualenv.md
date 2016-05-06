@@ -4,13 +4,21 @@
 
 ### Installing Virtualenv
 
+In the following code snippets, we use `$` to indicate the command line. Do not include this symbol when copying the commands!
+
+If you have pip, just open your terminal and type:
+
+```bash
+$ [sudo] pip install virtualenv
+```
+
+See the [official documentation](https://virtualenv.pypa.io/en/latest/installation.html) for additional ways on installing virtualenv.
+
 ### Usage example
 
 This section contains a step-by-step tutorial for setting up a simple virtual environment. You can easily adapt these steps to you application.
 
-Open your terminal. In the following code snippets, we use `$` to indicate the command line. Do not include this symbol when copying the commands!
-
-Start by creating a directory where your Python project will be, and move inside that directory:
+Open your terminal. Create a directory for your Python project, and move inside it:
 
 ```bash
 $ mkdir my_python_project
@@ -61,7 +69,7 @@ Work on your project while keeping the virtual environment activated. When you a
 
 If you list your pip-installed packages, you should see your global and user Python packages again.
 
-Good work! You've just learned how to setup a virtual environment for your Python projects.
+Good work! You've just learned how to setup a virtual environment for your Python projects. You may replicate these steps everytime to ensure one project's packages or versions don't conflict with another one's.
 
 ## Useful resources:
 
