@@ -1,5 +1,7 @@
 ## Why should you use virtual environments?
 
+
+
 ## Meet Virtualenv
 
 `virtualenv` is a tool to create isolated Python environments. In practical terms, it allows you to install packages within a container without causing conflicts with your globally installed packages (or with those of other virtual environments).
